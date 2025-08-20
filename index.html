@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+
+<style>
+    body {
+        animation: fadeIn 1.5s ease-in-out;
+    }
+    
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+</style>
+
+<style>
+    button, a {
+        transition: all 0.3s ease;
+    }
+    
+    button:hover, a:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+</style>
+
+<style>
+    .blink {
+        animation: blink 2s infinite;
+    }
+    
+    @keyframes blink {
+        0% { opacity: 1; }
+        50% { opacity: 0.5; }
+        100% { opacity: 1; }
+    }
+</style>
+
+<style>
+    .spinner {
+        border: 4px solid rgba(0, 0, 0, 0.1);
+        border-radius: 50%;
+        border-top: 4px solid #3498db;
+        width: 40px;
+        height: 40px;
+        animation: spin 1s linear infinite;
+    }
+    
+    @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+</style>
+
+<style>
+    html {
+        scroll-behavior: smooth;
+    }
+</style>
+
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Porto<span>folio</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <img src="WhatsApp Image 2025-07-31 at 09.37.22_00c08f07.jpg" alt="Profile" class="profile-pic"/>
+      <h1>Hello, I'm <span>Raihaan</span></h1>
+      <p>Software Developer & UI Designer</p>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I’m a student at IDN BOARDING SCHOOL CLASS.
+    </p>
+    <p>I'm class X RPL(software developer)</p>
+    <p>My hobi is archery, swiming, play game and watch drakor maybe</p>
+    <p>I am currently learning HTML and JS coding. I hope I can understand and comprehend it.</p>
+    <h3> <em> "Great programmers start by writing messy code—what matters is they never give up." </em></h3>
+  </section>
+  
+
+  <section class="skills">
+    <h2>My Skills</h2>
+    <div class="skill-item">
+        <span>HTML</span>
+        <div class="progress-bar">
+            <div class="progress" style="width: 10%;"></div>
+        </div>
+    </div>
+    <div class="skill-item">
+        <span>CSS</span>
+        <div class="progress-bar">
+            <div class="progress" style="width: 7%;"></div>
+        </div>
+    </div>
+    
+    </div>
+</section>
+
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <p>Email: raihaanzraihaan@gmail.com</p>
+    <div class="social-links">
+      <a href="https://github.com/raihaan17" class="social-btn github" target="_blank">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+      <a href="https://www.instagram.com/rhnsrys/" class="social-btn instagram" target="_blank">
+        <i class="fab fa-instagram"></i> Instagram
+      </a>
+      <a href="https://linkedin.com/in/yourusername" class="social-btn linkedin" target="_blank">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 jay. All rights reserved.</p>
+  </footer>
+</body>
+</html>
